@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "7ixclient",
+  "version": "${version}",
+  "name": "7ix Client",
+  "description": "A Blood Fantasy themed, Badlion-inspired client-side utility and menu framework.",
+  "authors": ["7ix Team"],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.sevenix.client.SevenixClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
