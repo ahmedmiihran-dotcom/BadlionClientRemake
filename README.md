@@ -15,7 +15,7 @@ A client-side Fabric mod project for Minecraft Java 1.21.11. It starts a Badlion
 ## Build requirements
 
 - Java 21 JDK
-- Gradle 8.14 or newer (Gradle 9 may also work with the selected Loom version)
+-Gradle 9.2.1
 - Internet access for Gradle to download Minecraft and Fabric dependencies
 
 Run from this folder:
